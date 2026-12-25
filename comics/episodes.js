@@ -26,5 +26,9 @@ const episodes =[
   {
     "source": "The grind for a 105-light-year jump",
     "title": "The grind for a 105-light-year jump"
+  },
+  {
+    "source": "Field Work Beneath the Galaxy",
+    "title": "Field Work Beneath the Galaxy"
   }
 ]
