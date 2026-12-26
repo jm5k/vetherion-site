@@ -34,5 +34,9 @@ const episodes =[
   {
     "source": "Donations, promotions, and a corvette",
     "title": "Donations, promotions, and a corvette"
+  },
+  {
+    "source": "Two Invitations, Fifty Sensor Fragments",
+    "title": "Two Invitations, Fifty Sensor Fragments"
   }
 ]
