@@ -38,5 +38,9 @@ const episodes =[
   {
     "source": "Two Invitations, Fifty Sensor Fragments",
     "title": "Two Invitations, Fifty Sensor Fragments"
+  },
+  {
+    "source": "The Detour to Grade Three",
+    "title": "The Detour to Grade Three"
   }
 ]
