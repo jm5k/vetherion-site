@@ -65,10 +65,15 @@ const last=episodes.length
 const label=n=>'EP '+String(n).padStart(3,'0')
 const buttons=[...document.querySelectorAll('nav button')]
 let current,start
+function artwork(kind,n){
+  const revision=episodes[n-1].revision
+  return kind+'-'+n+'.webp'+(revision?'?v='+revision:'')
+}
 const links=episodes.map(({title},i)=>{
   const n=i+1, a=document.createElement('a')
   a.href='#ep-'+n
-  a.innerHTML='<img alt="" src="thumb-'+n+'.webp"><span><small>'+label(n)+'</small></span>'
+  a.innerHTML='<img alt=""><span><small>'+label(n)+'</small></span>'
+  a.firstElementChild.src=artwork('thumb',n)
   a.lastElementChild.append(title)
   a.onclick=()=>{if(n===current) window.scrollTo(0,0)}
   get('archive').append(a)
@@ -87,7 +92,7 @@ function show(){
   get('title').textContent=title
   get('number').textContent=label(current)+' / '+last
   get('page').alt=title+' — comic by CMDR MASSIC'
-  get('full').href=get('page').src='page-'+current+'.webp'
+  get('full').href=get('page').src=artwork('page',current)
   get('share').textContent='Copy episode link'
   links.forEach((a,i)=>i+1===current?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
   ;[1,current-1,current+1,last].forEach((v,i)=>{
