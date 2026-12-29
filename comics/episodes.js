@@ -68,5 +68,10 @@ const episodes =[
     "source": "The recurring donation round",
     "title": "The recurring donation round",
     "revision": "B4B6A039B856"
+  },
+  {
+    "source": "Cargo fortress pilot wants more fun",
+    "title": "Cargo fortress pilot wants more fun",
+    "revision": "A40ABD30DFBF"
   }
 ]
