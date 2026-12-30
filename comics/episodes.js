@@ -78,5 +78,10 @@ const episodes =[
     "source": "Threat Level Zero_ Mission Failed",
     "title": "Threat Level Zero_ Mission Failed",
     "revision": "FBCD70556D64"
+  },
+  {
+    "source": "Hydrogen delivery under pirate fire",
+    "title": "Hydrogen delivery under pirate fire",
+    "revision": "E31949B62A7B"
   }
 ]
