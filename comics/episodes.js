@@ -83,5 +83,10 @@ const episodes =[
     "source": "Hydrogen delivery under pirate fire",
     "title": "Hydrogen delivery under pirate fire",
     "revision": "E31949B62A7B"
+  },
+  {
+    "source": "Voidhauler's Cargo Run to Lieutenant",
+    "title": "Voidhauler's Cargo Run to Lieutenant",
+    "revision": "4E301C7C3424"
   }
 ]
