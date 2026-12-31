@@ -88,5 +88,10 @@ const episodes =[
     "source": "Voidhauler's Cargo Run to Lieutenant",
     "title": "Voidhauler's Cargo Run to Lieutenant",
     "revision": "4E301C7C3424"
+  },
+  {
+    "source": "When Auto-Launch Meets the Door",
+    "title": "When Auto-Launch Meets the Door",
+    "revision": "EE170416EDB5"
   }
 ]
